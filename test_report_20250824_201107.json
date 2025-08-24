@@ -1,0 +1,79 @@
+{
+  "start_time": "2025-08-24T20:10:41.899343",
+  "test_suites": {
+    "tests.test_scoring_minimal": {
+      "tests_run": 1,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0,
+      "execution_time": 0.0011858940124511719,
+      "success": false
+    },
+    "tests.test_batch_processor": {
+      "tests_run": 15,
+      "failures": 2,
+      "errors": 6,
+      "skipped": 0,
+      "execution_time": 0.2919623851776123,
+      "success": false
+    },
+    "tests.test_parallel_downloader": {
+      "tests_run": 18,
+      "failures": 1,
+      "errors": 12,
+      "skipped": 0,
+      "execution_time": 0.2631034851074219,
+      "success": false
+    },
+    "tests.test_scheduler": {
+      "tests_run": 19,
+      "failures": 2,
+      "errors": 11,
+      "skipped": 0,
+      "execution_time": 0.38643574714660645,
+      "success": false
+    },
+    "tests.test_ml_scoring_optimizer": {
+      "tests_run": 24,
+      "failures": 1,
+      "errors": 17,
+      "skipped": 0,
+      "execution_time": 0.3257262706756592,
+      "success": false
+    },
+    "tests.test_score_visualization": {
+      "tests_run": 25,
+      "failures": 3,
+      "errors": 17,
+      "skipped": 0,
+      "execution_time": 1.1130168437957764,
+      "success": false
+    },
+    "tests.test_analyze_metadata": {
+      "tests_run": 24,
+      "failures": 3,
+      "errors": 6,
+      "skipped": 0,
+      "execution_time": 0.11357665061950684,
+      "success": false
+    },
+    "tests.test_integration": {
+      "tests_run": 11,
+      "failures": 2,
+      "errors": 8,
+      "skipped": 0,
+      "execution_time": 0.2956242561340332,
+      "success": false
+    }
+  },
+  "summary": {
+    "total_tests": 137,
+    "passed": 45,
+    "failed": 14,
+    "errors": 78,
+    "skipped": 0,
+    "success_rate": 32.846715328467155
+  },
+  "end_time": "2025-08-24T20:11:07.788694",
+  "total_execution_time": 26.788707733154297
+}
